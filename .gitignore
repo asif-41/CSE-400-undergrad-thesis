@@ -1,0 +1,55 @@
+# Compiled files
+*.exe
+*.out
+*.class
+*.jar
+*.pyc
+__pycache__/
+
+# Data files
+*.csv
+*.xlsx
+*.dat
+*.h5
+
+# Model files
+# *.model
+*.pkl
+*.pickle
+*.weights
+
+# LaTeX files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+
+# IDE files
+.vscode/
+.idea/
+
+# Virtual environments
+venv/
+env/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large data directories
+datasets/
+# models/
+results/large/
+
+*Senior's*
+*drive_cred_original*

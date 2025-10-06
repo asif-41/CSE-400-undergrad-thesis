@@ -1,0 +1,41 @@
+**************************************************************************************************** 100.0%
+svm ns
+Neutral-Neutral
+	accuracy_rate: 80.33%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 19.67%
+Smile-Smile
+	accuracy_rate: 83.64%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 16.36%
+**************************************************************************************************** 100.0%
+rand_forest ns
+Neutral-Neutral
+	accuracy_rate: 79.30%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 20.70%
+Smile-Smile
+	accuracy_rate: 80.57%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 19.43%
+**************************************************************************************************** 100.0%
+lda ns
+Neutral-Neutral
+	accuracy_rate: 92.55%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 7.45%
+Smile-Smile
+	accuracy_rate: 93.80%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 6.20%
+**************************************************************************************************** 100.0%
+lr ns
+Neutral-Neutral
+	accuracy_rate: 80.74%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 19.26%
+Smile-Smile
+	accuracy_rate: 82.10%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 17.90%
+

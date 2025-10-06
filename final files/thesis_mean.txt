@@ -1,0 +1,277 @@
+before 
+
+**************************************************************************************************** 100.0%
+svm ns
+Neutral-Neutral
+	accuracy_rate: 82.28%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 17.72%
+Smile-Smile
+	accuracy_rate: 83.09%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 16.91%
+**************************************************************************************************** 100.0%
+svm n
+Neutral-Neutral
+	accuracy_rate: 76.61%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 23.39%
+Smile-Smile
+	accuracy_rate: 78.28%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 21.72%
+**************************************************************************************************** 100.0%
+rand_forest ns
+Neutral-Neutral
+	accuracy_rate: 79.67%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 20.33%
+Smile-Smile
+	accuracy_rate: 79.83%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 20.17%
+**************************************************************************************************** 100.0%
+rand_forest n
+Neutral-Neutral
+	accuracy_rate: 73.24%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 26.76%
+Smile-Smile
+	accuracy_rate: 73.17%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 26.83%
+**************************************************************************************************** 100.0%
+decision_tree ns
+Neutral-Neutral
+	accuracy_rate: 33.24%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 66.76%
+Smile-Smile
+	accuracy_rate: 32.76%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 67.24%
+**************************************************************************************************** 100.0%
+decision_tree n
+Neutral-Neutral
+	accuracy_rate: 31.39%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 68.61%
+Smile-Smile
+	accuracy_rate: 31.25%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 68.75%
+**************************************************************************************************** 100.0%
+knn ns
+Neutral-Neutral
+	accuracy_rate: 54.78%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 45.22%
+Smile-Smile
+	accuracy_rate: 60.96%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 39.04%
+**************************************************************************************************** 100.0%
+knn n
+Neutral-Neutral
+	accuracy_rate: 51.10%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 48.90%
+Smile-Smile
+	accuracy_rate: 55.68%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 44.32%
+**************************************************************************************************** 100.0%
+lda ns
+Neutral-Neutral
+	accuracy_rate: 92.31%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 7.69%
+Smile-Smile
+	accuracy_rate: 92.28%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 7.72%
+**************************************************************************************************** 100.0%
+lda n
+Neutral-Neutral
+	accuracy_rate: 87.39%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 12.61%
+Smile-Smile
+	accuracy_rate: 89.45%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 10.55%
+**************************************************************************************************** 100.0%
+lr ns
+Neutral-Neutral
+	accuracy_rate: 81.30%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 18.70%
+Smile-Smile
+	accuracy_rate: 81.91%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 18.09%
+**************************************************************************************************** 100.0%
+lr n
+Neutral-Neutral
+	accuracy_rate: 73.24%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 26.76%
+Smile-Smile
+	accuracy_rate: 75.75%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 24.25%
+**************************************************************************************************** 100.0%
+naive_bayes ns
+Neutral-Neutral
+	accuracy_rate: 45.29%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 54.71%
+Smile-Smile
+	accuracy_rate: 45.40%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 54.60%
+**************************************************************************************************** 100.0%
+naive_bayes n
+Neutral-Neutral
+	accuracy_rate: 49.17%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 50.83%
+Smile-Smile
+	accuracy_rate: 46.59%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 53.41%
+
+
+
+
+
+
+
+
+
+
+
+
+
+After
+
+**************************************************************************************************** 100.0%
+svm ns
+Neutral-Neutral
+	accuracy_rate: 76.31%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 23.69%
+Smile-Smile
+	accuracy_rate: 76.37%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 23.63%
+**************************************************************************************************** 100.0%
+svm n
+Neutral-Neutral
+	accuracy_rate: 67.83%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 32.17%
+Smile-Smile
+	accuracy_rate: 69.09%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 30.91%
+**************************************************************************************************** 100.0%
+rand_forest ns
+Neutral-Neutral
+	accuracy_rate: 67.38%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 32.62%
+Smile-Smile
+	accuracy_rate: 70.75%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 29.25%
+**************************************************************************************************** 100.0%
+rand_forest n
+Neutral-Neutral
+	accuracy_rate: 60.79%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 39.21%
+Smile-Smile
+	accuracy_rate: 61.42%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 38.58%
+**************************************************************************************************** 100.0%
+decision_tree ns
+Neutral-Neutral
+	accuracy_rate: 9.14%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 90.86%
+Smile-Smile
+	accuracy_rate: 10.01%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 89.99%
+**************************************************************************************************** 100.0%
+decision_tree n
+Neutral-Neutral
+	accuracy_rate: 7.52%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 92.48%
+Smile-Smile
+	accuracy_rate: 8.53%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 91.47%
+**************************************************************************************************** 100.0%
+knn ns
+Neutral-Neutral
+	accuracy_rate: 15.69%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 84.31%
+Smile-Smile
+	accuracy_rate: 17.35%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 82.65%
+**************************************************************************************************** 100.0%
+knn n
+Neutral-Neutral
+	accuracy_rate: 15.87%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 84.13%
+Smile-Smile
+	accuracy_rate: 16.90%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 83.10%
+**************************************************************************************************** 100.0%
+lr ns
+Neutral-Neutral
+	accuracy_rate: 80.57%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 19.43%
+Smile-Smile
+	accuracy_rate: 81.81%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 18.19%
+**************************************************************************************************** 100.0%
+lr n
+Neutral-Neutral
+	accuracy_rate: 74.24%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 25.76%
+Smile-Smile
+	accuracy_rate: 74.26%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 25.74%
+**************************************************************************************************** 100.0%
+naive_bayes ns
+Neutral-Neutral
+	accuracy_rate: 75.45%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 24.55%
+Smile-Smile
+	accuracy_rate: 75.86%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 24.14%
+**************************************************************************************************** 100.0%
+naive_bayes n
+Neutral-Neutral
+	accuracy_rate: 68.69%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 31.31%
+Smile-Smile
+	accuracy_rate: 68.51%
+	uncertainty_rate: 0.00%
+	inaccuracy_rate: 31.49%
